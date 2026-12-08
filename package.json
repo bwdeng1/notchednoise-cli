@@ -1,0 +1,29 @@
+{
+  "name": "notchednoise-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to compute dual-ear notched filter parameters, octave checks, and render local stereo WAV audio",
+  "type": "module",
+  "bin": {
+    "notchednoise": "./bin/notchednoise.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://notchednoise.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bwdeng1/notchednoise-cli.git"
+  },
+  "keywords": [
+    "audio",
+    "web-audio",
+    "biquad",
+    "notch-filter",
+    "wav",
+    "cli"
+  ]
+}
